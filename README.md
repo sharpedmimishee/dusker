@@ -5,4 +5,4 @@ A programming language. it makes projects dusker.
 - language server support: ds-ls
 - toolchain system: ds-vespre
 - guide book: dusker-nomiconomy
-- document book: eveni-lexicon
+- document book system: eveni-lexicon
